@@ -15,22 +15,22 @@ O Labai possui um total de 11 janelas, sendo 7 janelas basculantes para o lado e
 (foto das janelas externas)
 (foto das janelas internas)
 
-## Porta
+### Porta
 
 O Labai possui apenas uma porta.
 
-## Circuitos de iluminação
+### Circuitos de iluminação
 
 O Labai possui 2 circuitos de iluminação, cada um possui 3 luminárias com 2 lâmpadas. Cada circuito é comandado por um interruptor simples.
 
 (foto das lunminárias)
 (foto dos interrruptores)
 
-## Projetor multimídia
+### Projetor multimídia
 
 O Labai possui 1 projetor multimídia localizado no teto da sala.
 
-## Ar condicionado
+### Aparelho de ar condicionado
 
 O Labai possui 1 aparelho de ar condicionado.
 
