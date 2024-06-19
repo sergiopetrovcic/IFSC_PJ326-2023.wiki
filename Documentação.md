@@ -76,8 +76,14 @@ O Labai possui 9 computadores tipo desktop, sendo 1 computador para o professor 
 
 ## Banco de dados
 
+### Banco de dados MySQL
+
 (foto das tabelas)
 (link para os códigos de criação das tabelas)
+
+### Códigos PHP para acesso ao banco de dados
+
+(link para os códigos PHP)
 
 ## Instalação do sistema
 
