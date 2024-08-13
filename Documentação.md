@@ -83,6 +83,7 @@ Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&
 Para _location_=Labai, são aceitos os seguintes valores de tag:
 * _type_=ArCondicionado: AR01;
 * _type_=Computador: PC00 a PC08;
+* _type_=Janela: JN01 a JN11;
 * _type_=Luminaria: LM01 e LM02;
 * _type_=Porta: PT01;
 * _type_=Projetor: PR01.
