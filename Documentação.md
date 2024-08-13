@@ -78,8 +78,6 @@ O Labai possui 9 computadores tipo desktop, sendo 1 computador para o professor 
 
 A atualização do status dos itens é feita através do envio das informações para uma página PHP. Por questões de segurança, o endereço será propositalmente omitido, chamado apenas de update.php. Apenas a coluna _time_ é atualizada na tabela **sismef**. qqAs informações são enviadas através de três vetores de variáveis: location[], type[] e tag[]. Portanto, vários itens podem ser atualizados simultaneamente, bastando concatenar as informações no endereço.
 
-Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&location[]=Labai&type[]=ArCondicionado&tag[]=AR01
-
 Para _location_=Labai, são aceitos os seguintes valores de tag:
 * _type_=ArCondicionado: AR01;
 * _type_=Computador: PC00 a PC08;
@@ -87,6 +85,14 @@ Para _location_=Labai, são aceitos os seguintes valores de tag:
 * _type_=Luminaria: LM01 e LM02;
 * _type_=Porta: PT01;
 * _type_=Projetor: PR01.
+
+Para detecção das luzes acesas:
+if(voltage1 > 180) { url = AddString(url, "&location[]=Labai&type[]=Luminaria&tag[]=LM01"); }
+
+Para detecção de janela aberta:
+if(estadoJanelaUm == LOW) { url = AddString(url, "&location[]=Labai&type[]=Janela&tag[]=JN01"); }
+
+Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&location[]=Labai&type[]=ArCondicionado&tag[]=AR01
 
 ## Banco de dados
 
