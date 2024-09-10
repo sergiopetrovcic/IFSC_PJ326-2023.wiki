@@ -201,7 +201,12 @@ Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&
 
 ### Banco de dados MySQL
 
-(foto das tabelas)
+<p align="center">Figura 13: tabela do banco de dados MySQL.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/mysql.png"></p>
+
+<p align="center">Fonte: autor.</p>
+
 (link para os códigos de criação das tabelas)
 
 ### Códigos PHP para acesso ao banco de dados
