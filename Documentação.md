@@ -4,9 +4,9 @@
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Laboratório de Automação Industrial (Labai) do IFSC Câmpus Itajaí foi o espaço físico escolhido para a execução do projeto de extensão. O Labai está localizado no 3° andar do bloco 3.</p>
 
-<p align="center">Figura 1: instalação da infraestrutura de canaletas pelos participantes do projeto no Laboratório de Automação Industrial.</p>
+<p align="center">Figura 1: instalação da infraestrutura pelos participantes do projeto no Laboratório de Automação Industrial.</p>
 
-![Laboratório de Automação Industrial](https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg)
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg"></p>
 
 <p align="center">Fonte: autor.</p>
 
@@ -16,37 +16,100 @@
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui um total de 11 janelas, sendo 7 janelas basculantes para o lado externo da edificação e 4 janelas basculantes para a área interna da edificação.</p>
 
-(foto das janelas externas)
-(foto das janelas internas)
+<p align="center">Figura 2: janelas externas e internas do Laboratório de Automação Industrial.</p>
+
+<div align="center">
+<table>
+    <thead>
+        <tr>
+            <th align="center">Janelas externas</th>
+            <th align="center">Janelas internas</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20220517_203348836.jpg" width=600 height=400></td>
+            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190327494_MP.jpg" width=600 height=400></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+<p align="center">Fonte: autor.</p>
 
 ### Porta
 
-O Labai possui apenas uma porta.
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui apenas uma porta.</p>
 
 ### Circuitos de iluminação
 
-O Labai possui 2 circuitos de iluminação, cada um possui 3 luminárias com 2 lâmpadas. Cada circuito é comandado por um interruptor simples.
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 2 circuitos de iluminação, cada um possui 3 luminárias com 2 lâmpadas. Cada circuito é comandado por um interruptor simples.</p>
 
-(foto das lunminárias)
-(foto dos interrruptores)
+<p align="center">Figura 3: interruptores e luminárias do Laboratório de Automação Industrial.</p>
+
+<div align="center">
+<table>
+    <thead>
+        <tr>
+            <th align="center">Interruptores</th>
+            <th align="center">Luminárias</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20220517_203348836.jpg" width=600 height=400></td>
+            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190327494_MP.jpg" width=600 height=400></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+<p align="center">Fonte: autor.</p>
 
 ### Projetor multimídia
 
-O Labai possui 1 projetor multimídia localizado no teto da sala.
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 1 projetor multimídia localizado no teto da sala.</p>
 
-(foto do projetor multimídia)
+<p align="center">Figura 4: projetor multimídia do Laboratório de Automação Industrial.</p>
+
+![Laboratório de Automação Industrial](https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg)
+
+<p align="center">Fonte: autor.</p>
 
 ### Aparelho de ar condicionado
 
-O Labai possui 1 aparelho de ar condicionado.
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 1 aparelho de ar condicionado.</p>
 
-(foto do aparelho de ar condicionado)
+<p align="center">Figura 5: aparelho de ar condicionado do Laboratório de Automação Industrial.</p>
+
+![Laboratório de Automação Industrial](https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg)
+
+<p align="center">Fonte: autor.</p>
 
 ### Conputadores
 
-O Labai possui 9 computadores tipo desktop, sendo 1 computador para o professor e 8 computadores para os alunos.
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 9 computadores tipo desktop, sendo 1 computador para o professor e 8 computadores para os alunos.</p>
 
-(foto dos computadores)
+<p align="center">Figura 6: instalação da infraestrutura pelos participantes do projeto no Laboratório de Automação Industrial.</p>
+
+<div align="center">
+<table>
+    <thead>
+        <tr>
+            <th align="center">Computadores dos alunos</th>
+            <th align="center">Computador do professor</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20220517_203348836.jpg" width=600 height=400></td>
+            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190327494_MP.jpg" width=600 height=400></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+<p align="center">Fonte: autor.</p>
 
 ## Sensores utilizados
 
