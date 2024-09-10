@@ -2,15 +2,19 @@
 
 ## O espaço físico
 
-O Laboratório de Automação Industrial (Labai) do IFSC Câmpus Itajaí foi o espaço físico escolhido para a execução do projeto de extensão. O Labai está localizado no 3° andar do bloco 3. 
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Laboratório de Automação Industrial (Labai) do IFSC Câmpus Itajaí foi o espaço físico escolhido para a execução do projeto de extensão. O Labai está localizado no 3° andar do bloco 3.</p>
 
-(foto do laboratório)
+<p align="center">Figura 1: instalação da infraestrutura de canaletas pelos participantes do projeto no Laboratório de Automação Industrial.</p>
+
+![Laboratório de Automação Industrial](https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg)
+
+<p align="center">Fonte: autor.</p>
 
 ## Pontos monitorados
 
 ### Janelas
 
-O Labai possui um total de 11 janelas, sendo 7 janelas basculantes para o lado externo da edificação e 4 janelas basculantes para a área interna da edificação.
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui um total de 11 janelas, sendo 7 janelas basculantes para o lado externo da edificação e 4 janelas basculantes para a área interna da edificação.</p>
 
 (foto das janelas externas)
 (foto das janelas internas)
