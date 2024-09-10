@@ -19,7 +19,7 @@
 <p align="center">Figura 2: janelas externas e internas do Laboratório de Automação Industrial.</p>
 
 <div align="center">
-<table>
+<table border="0" cellspacing="0" cellpadding="0">
     <thead>
         <tr>
             <th align="center">Janelas externas</th>
