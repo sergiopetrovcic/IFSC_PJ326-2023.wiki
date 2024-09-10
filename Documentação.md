@@ -2,7 +2,7 @@
 
 ## O espaço físico
 
-O Laboratório de Automação Industrial (Labai) do IFSC Câmpus Itajaí foi o espaço físico escolhido para a execução do projeto de extensão. O Labai está localizado no bloco X, piso Y.
+O Laboratório de Automação Industrial (Labai) do IFSC Câmpus Itajaí foi o espaço físico escolhido para a execução do projeto de extensão. O Labai está localizado no 3° andar do bloco 3. 
 
 (foto do laboratório)
 
