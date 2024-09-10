@@ -149,7 +149,7 @@
 
 <p align="center">Figura 10: serviço do Windows.</p>
 
-<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/sismef.png"></p>
 
 <p align="center">Fonte: autor.</p>
 
@@ -223,3 +223,13 @@ Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&
 (foto externa da caixa de passagem)
 
 (foto interna da caixa de passagem)
+
+## Resultado
+
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 10: página com o status de cada ponto monitorado.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/sismef2.png"></p>
+
+<p align="center">Fonte: autor.</p>
