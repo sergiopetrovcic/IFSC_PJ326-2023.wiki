@@ -115,27 +115,63 @@
 
 ### Sensor magnético
 
-(foto do sensor magnético instalado na janela)
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 7: sensor magnético.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240430_192909573_HDR.jpg"></p>
+
+<p align="center">Fonte: autor.</p>
 
 ### Sensor de tensão
 
-(foto do sensor de tensão instalado)
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 8: sensor de tensão.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+
+<p align="center">Fonte: autor.</p>
 
 ### Sensor de corrente
 
-(foto do sensor de corrente instalado)
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 9: sensor de corrente.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+
+<p align="center">Fonte: autor.</p>
 
 ### Serviço do Windows
 
-(foto do serviço do windows)
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 10: serviço do Windows.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+
+<p align="center">Fonte: autor.</p>
 
 ## Controlador utilizado
 
-(foto do esp32)
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 11: controlador esp32.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+
+<p align="center">Fonte: autor.</p>
 
 ### Esquema de ligação
 
-(foto do esquema de ligação)
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+
+<p align="center">Figura 12: esquema de ligação.</p>
+
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240430_192909573_HDR.jpg"></p>
+
+<p align="center">Fonte: autor.</p>
 
 ### Código
 
