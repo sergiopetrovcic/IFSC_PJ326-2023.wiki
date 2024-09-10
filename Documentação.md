@@ -72,7 +72,7 @@
 
 <p align="center">Figura 4: projetor multimídia do Laboratório de Automação Industrial.</p>
 
-![Laboratório de Automação Industrial](https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg)
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
 
 <p align="center">Fonte: autor.</p>
 
@@ -82,7 +82,7 @@
 
 <p align="center">Figura 5: aparelho de ar condicionado do Laboratório de Automação Industrial.</p>
 
-![Laboratório de Automação Industrial](https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20231205_190208818.jpg)
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190336235_MP.jpg"></p>
 
 <p align="center">Fonte: autor.</p>
 
