@@ -159,7 +159,7 @@ Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&
 
 ### Banco de dados MySQL
 
-<p align="center">Figura 13: tabela do banco de dados MySQL.</p>
+<p align="center">Figura 11: tabela do banco de dados MySQL.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/mysql.png"></p>
 
@@ -189,9 +189,9 @@ Ex: https://<domínio>/update.php?location[]=Labai&type[]=Computador&tag[]=PC01&
 
 ## Resultado
 
-<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O status de cada ponto monitorado pode ser visualizado através do link [https://sismef.petrovcic.com.br/labai.php](https://sismef.petrovcic.com.br/labai.php).</p>
 
-<p align="center">Figura 10: página com o status de cada ponto monitorado.</p>
+<p align="center">Figura 12: página com o status de cada ponto monitorado.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/sismef2.png"></p>
 
