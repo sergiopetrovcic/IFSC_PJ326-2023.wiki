@@ -45,32 +45,11 @@
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 2 circuitos de iluminação, cada um possui 3 luminárias com 2 lâmpadas. Cada circuito é comandado por um interruptor simples.</p>
 
-<p align="center">Figura 3: interruptores e luminárias do Laboratório de Automação Industrial.</p>
-
-<div align="center">
-<table>
-    <thead>
-        <tr>
-            <th align="center">Interruptores</th>
-            <th align="center">Luminárias</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20220517_203348836.jpg" width=600 height=400></td>
-            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190327494_MP.jpg" width=600 height=400></td>
-        </tr>
-    </tbody>
-</table>
-</div>
-
-<p align="center">Fonte: autor.</p>
-
 ### Projetor multimídia
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 1 projetor multimídia localizado no teto da sala.</p>
 
-<p align="center">Figura 4: projetor multimídia do Laboratório de Automação Industrial.</p>
+<p align="center">Figura 3: projetor multimídia do Laboratório de Automação Industrial.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
 
@@ -80,7 +59,7 @@
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 1 aparelho de ar condicionado.</p>
 
-<p align="center">Figura 5: aparelho de ar condicionado do Laboratório de Automação Industrial.</p>
+<p align="center">Figura 4: aparelho de ar condicionado do Laboratório de Automação Industrial.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190336235_MP.jpg"></p>
 
@@ -90,34 +69,13 @@
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Labai possui 9 computadores tipo desktop, sendo 1 computador para o professor e 8 computadores para os alunos.</p>
 
-<p align="center">Figura 6: instalação da infraestrutura pelos participantes do projeto no Laboratório de Automação Industrial.</p>
-
-<div align="center">
-<table>
-    <thead>
-        <tr>
-            <th align="center">Computadores dos alunos</th>
-            <th align="center">Computador do professor</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20220517_203348836.jpg" width=600 height=400></td>
-            <td align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190327494_MP.jpg" width=600 height=400></td>
-        </tr>
-    </tbody>
-</table>
-</div>
-
-<p align="center">Fonte: autor.</p>
-
 ## Sensores utilizados
 
 ### Sensor magnético
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
 
-<p align="center">Figura 7: sensor magnético.</p>
+<p align="center">Figura 5: sensor magnético.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240430_192909573_HDR.jpg"></p>
 
@@ -125,29 +83,29 @@
 
 ### Sensor de tensão
 
-<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os sensores de tensão foram utilizados para detectar se os circuitos de iluminação estão ligados ou desligados.</p>
 
-<p align="center">Figura 8: sensor de tensão.</p>
+<p align="center">Figura 6: sensor de tensão.</p>
 
-<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/sensor-de-tensao.jpg"></p>
 
 <p align="center">Fonte: autor.</p>
 
 ### Sensor de corrente
 
-<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os sensores de corrente foram utilizados para detectar se o ar condicionado e o projetor multimídia estão ligados ou desligados.</p>
 
-<p align="center">Figura 9: sensor de corrente.</p>
+<p align="center">Figura 7: sensor de corrente.</p>
 
-<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_2909.png"></p>
 
 <p align="center">Fonte: autor.</p>
 
 ### Serviço do Windows
 
-<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um software do tipo _Windows Service_ foi utilizado para detectar quando os computadores estão ligados.</p>
 
-<p align="center">Figura 10: serviço do Windows.</p>
+<p align="center">Figura 8: serviço do Windows.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/sismef.png"></p>
 
@@ -155,11 +113,11 @@
 
 ## Controlador utilizado
 
-<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O controlador ESP32 de 38 pinos foi utilizado para realizar a leitura de todos os sensores e realizar a comunicação com o banco de dados.</p>
 
-<p align="center">Figura 11: controlador esp32.</p>
+<p align="center">Figura 9: controlador esp32.</p>
 
-<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240910_190345760_HDR.jpg"></p>
+<p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/esp32.jpg"></p>
 
 <p align="center">Fonte: autor.</p>
 
@@ -167,7 +125,7 @@
 
 <p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O sensor magnético foi utilizado para a detecção do estado da porta e janelas.</p>
 
-<p align="center">Figura 12: esquema de ligação.</p>
+<p align="center">Figura 10: esquema de ligação.</p>
 
 <p align="center"><img src="https://github.com/sergiopetrovcic/IFSC_PJ326-2023/blob/main/Images/IMG_20240430_192909573_HDR.jpg"></p>
 
